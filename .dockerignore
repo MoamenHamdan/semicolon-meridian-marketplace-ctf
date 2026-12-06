@@ -1,0 +1,5 @@
+.env
+semicolon-marketplace-flags.json
+__pycache__/
+*.pyc
+.git/

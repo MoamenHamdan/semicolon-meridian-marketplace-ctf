@@ -1,0 +1,5 @@
+.env
+semicolon-marketplace-flags.json
+static/legacy/marketplace.config.bak
+__pycache__/
+*.pyc

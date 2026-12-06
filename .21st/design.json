@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "project": {
+    "name": "semicolon-marketplace-ctf",
+    "productType": "controlled web-security workshop application",
+    "stack": ["Flask", "custom Python gateway", "Docker Compose"]
+  },
+  "sources": {
+    "tokens": [],
+    "components": [],
+    "assets": [],
+    "instructions": []
+  },
+  "design": {
+    "colorMode": "light",
+    "colors": {"ink":"#132526","paper":"#f7f5ef","signal":"#d9f45c","accent":"#ed7255"},
+    "typography": {"ui":"Inter/system sans", "display":"Georgia serif"},
+    "spacing": {"base":"8px"},
+    "radius": {"card":"14px"},
+    "shadows": {},
+    "motion": {"transitions":"subtle hover only"},
+    "density": "comfortable"
+  },
+  "components": {
+    "installed": [],
+    "preferredPrimitives": [],
+    "patterns": []
+  },
+  "constraints": {
+    "must": [],
+    "avoid": []
+  },
+  "decisions": ["Marketplace operations direction: editorial headings, dense operational tables, light paper surfaces, no gradients, responsive card grid."],
+  "evidence": [],
+  "generatedAt": "2026-12-03T22:13:15.133Z"
+}

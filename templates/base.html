@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ title }} · Meridian Marketplace</title><link rel="stylesheet" href="/static/app.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="mark">;</span><span>SEMICOLON<small>MERIDIAN MARKETPLACE</small></span></a><nav><a href="/bulletins">Bulletins</a><a href="/transport">Transport</a>{% if user %}<a href="/dashboard">Workspace</a><form method="post" action="/sign-out"><button>Sign out</button></form>{% else %}<a href="/sign-in">Sign in</a>{% endif %}</nav></header>
+<main>{% if user %}<div class="session"><i></i> Signed in as <b>{{ user }}</b><span>{{ role }}</span></div>{% endif %}{{ body }}</main>
+<footer><span>Semicolon Meridian · controlled workshop environment</span><span>{{ section }}</span></footer>
+{% for script in scripts %}<script src="/static/js/{{ script }}"></script>{% endfor %}
+</body></html>

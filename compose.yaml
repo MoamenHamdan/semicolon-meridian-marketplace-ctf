@@ -1,0 +1,16 @@
+services:
+  web:
+    build: .
+    env_file: .env
+    command: python app.py
+    restart: unless-stopped
+
+  gateway:
+    build: .
+    env_file: .env
+    command: python gateway.py
+    depends_on:
+      - web
+    ports:
+      - "8087:8087"
+    restart: unless-stopped
